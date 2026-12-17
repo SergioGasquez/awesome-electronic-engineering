@@ -69,6 +69,7 @@ videos where he replies to any question fro .
 ## Circuits Simulators ##
 
 - [LTspice](http://www.analog.com/en/design-center/design-tools-and-calculators.html) - Free software with a great variety of design simulation tools.
+- [MatterDecode](https://github.com/nazeeh111/MatterDecode) - Local workbench for passive DC resistor networks that compares competing schematics, predicts node voltages, and ranks the next measurement.
 
 ## PCB ##
 

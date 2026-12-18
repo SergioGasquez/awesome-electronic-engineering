@@ -147,6 +147,7 @@ videos where he replies to any question fro .
 - [Electronics Weekly](https://www.electronicsweekly.com/) - Electronics Weekly is a good resource for those looking for industry-related news. There are topics in business, design, products, and so much more which are all directly related to electrical engineering. You can also use it to view available jobs or post jobs yourself.
 - [OminiPCB Engineering Tools](https://ominipcb.com/engineering-tools) - Online PCB engineering calculators and tools for trace width, impedance, stack-up, vias, cost, weight, panelization, and manufacturing calculations.
 - [Graticule](https://github.com/SunSinD/Graticule) - Open source browser and CLI tool that turns oscilloscope screenshots into CSV waveform data, clean plots, measurement tables, XY, FFT, and Bode plots.
+- [DXZ Automotive Lighting Calculators](https://github.com/DXZ-Lighting/automotive-lighting-calculators) - Open-source calculators for LED throw distance and DC harness voltage drop.
 
 ## Contribute ##
 

@@ -89,6 +89,7 @@ videos where he replies to any question fro .
 - [Reference Gerber Viewer](https://gerber.ucamco.com/) - Free and online Gerber viewer developed by Ucamco.
 - [Tracespace.io](http://viewer.tracespace.io/) - Online viewer that allows to seeing each layer isolated.
 - [Salitronic Gerber Analyzer](https://salitronic.com/gerber_analyzer) - Free in-browser viewer for Gerber, ODB++ and IPC-2581. Shows each layer and the assembled board, and runs a DRC, a layer diff and a pick-and-place view. No install or sign-up.
+- [Embeddronics Gerber Viewer](https://embeddronics.com/tools/gerber-viewer) - Free browser viewer for Gerber ZIPs up to 20 MiB. Inspect both board faces, toggle drill and copper layers, and preview solder-mask colors.
 
 ## Forums ##
 

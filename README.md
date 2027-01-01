@@ -32,6 +32,7 @@
 - [AirgapFlux](https://explore.airgapflux.in/) -  A collection of electrical (power and energy) and electronic engineering (+control and DSP) resources.
 - [Electronics Tutorials](https://www.electronics-tutorials.ws/) - Very descriptive tutorials in many different fields of
 electronics.
+- [Circuit Streak](https://circuitstreak.com/) - Free interactive practice problems across 11 DC, AC, and transient circuit analysis topics (KVL, KCL, Thévenin, op-amps, diodes, phasors, filters, resonance, and RLC step response) with deterministic step-by-step solutions and animated current flow.
 - [Electronics Club](https://electronicsclub.info/) - A website for anyone wishing to learn about electronics or build simple projects. Written for beginners but used by many others as a quick reference.
 - [Adafruit Learning System](https://learn.adafruit.com/) - It provides a good bit of documentations for a lot of their products, various projects and topics. While these articles tend to geared to beginners and hobbyists, it provides a good resource to discover a new topic.
 - [DistroForge Learn](https://distroforge.com/learn) - Free courses on how the electric distribution grid works: AC power, transformers, protection coordination, reliability, and field safety.
